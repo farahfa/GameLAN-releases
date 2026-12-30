@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.4
+
+- Join codes pasted with extra spaces or hidden characters, such as from a messaging app, now work.
+
+## v1.0.3
+
+- Windows: GameLAN can be installed from the Microsoft Store.
+- Windows: a new installer adds GameLAN to the Start menu, and uninstalling removes GameLAN's firewall rules and network driver.
+
 ## v1.0.2
 
 - Fixed players being unable to join because of fake addresses from the internet.
